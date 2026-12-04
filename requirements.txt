@@ -1,0 +1,6 @@
+langchain==0.3.30
+langchain-openai==0.3.35
+python-telegram-bot==22.8
+ddgs==9.16.1
+requests>=2.32,<3
+python-dotenv>=1.0,<2

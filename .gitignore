@@ -1,0 +1,17 @@
+.env
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+logs/*.log
+logs/*.log.*
+logs/*.jsonl
+logs/*.jsonl.*
+data/memory.json
+data/memory.json.*
+workspace/*
+!workspace/README.md
